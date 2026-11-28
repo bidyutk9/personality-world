@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover your personality with Personality World. Take fun personality tests in English, Hindi and Assamese.">
+  <title>Personality World | Discover Yourself</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">🌈 Personality World</a>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="as">অসমীয়া</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-icon">🧠✨</div>
+      <p class="eyebrow" data-i18n="welcome">WELCOME TO YOUR INNER WORLD</p>
+      <h1 data-i18n="heading">Discover the Real You</h1>
+      <p data-i18n="subtitle">Explore your personality, understand your thinking and discover what makes you unique.</p>
+      <button id="startButton" class="primary-btn" data-i18n="start">Explore Tests →</button>
+    </section>
+
+    <section class="tests-section" id="tests">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="collection">DISCOVER YOURSELF</p>
+        <h2 data-i18n="choose">Choose Your Personality Test</h2>
+        <p data-i18n="chooseDesc">Select a category and begin your journey.</p>
+      </div>
+
+      <div class="test-grid" id="testGrid">
+        <article class="test-card" data-test="general">
+          <span class="test-icon">🧩</span>
+          <h3 data-i18n="general">General Personality</h3>
+          <p data-i18n="generalDesc">Discover your overall personality type.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+
+        <article class="test-card" data-test="love">
+          <span class="test-icon">❤️</span>
+          <h3 data-i18n="love">Love & Relationships</h3>
+          <p data-i18n="loveDesc">Explore how you connect with others.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+
+        <article class="test-card" data-test="friendship">
+          <span class="test-icon">🤝</span>
+          <h3 data-i18n="friendship">Friendship Style</h3>
+          <p data-i18n="friendshipDesc">Discover what kind of friend you are.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+
+        <article class="test-card" data-test="thinking">
+          <span class="test-icon">💡</span>
+          <h3 data-i18n="thinking">Thinking Style</h3>
+          <p data-i18n="thinkingDesc">Explore how your mind approaches life.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+
+        <article class="test-card" data-test="lifestyle">
+          <span class="test-icon">🌿</span>
+          <h3 data-i18n="lifestyle">Lifestyle</h3>
+          <p data-i18n="lifestyleDesc">Discover your everyday lifestyle personality.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+
+        <article class="test-card" data-test="fun">
+          <span class="test-icon">🎭</span>
+          <h3 data-i18n="fun">Fun & Imagination</h3>
+          <p data-i18n="funDesc">Discover your playful and creative side.</p>
+          <button class="test-btn" data-i18n="takeTest">Take Test →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="quizSection" class="quiz-section" hidden>
+      <button id="backButton" class="back-btn" data-i18n="back">← Back to tests</button>
+      <div class="quiz-panel">
+        <p id="quizCategory" class="eyebrow"></p>
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+        <p id="questionCount"></p>
+        <h2 id="questionText"></h2>
+        <div id="answerOptions"></div>
+        <button id="nextButton" class="primary-btn" disabled data-i18n="next">Next →</button>
+      </div>
+    </section>
+
+    <section id="resultSection" class="result-section" hidden>
+      <div id="resultCard" class="result-card">
+        <p class="eyebrow" data-i18n="yourResult">YOUR PERSONALITY RESULT</p>
+        <div id="resultEmoji" class="result-emoji">🌟</div>
+        <h2 id="resultTitle"></h2>
+        <p id="resultDescription"></p>
+        <p id="resultDetail"></p>
+        <p class="result-brand">Personality World 🌈</p>
+      </div>
+      <div class="result-actions">
+        <button id="shareButton" class="primary-btn" data-i18n="share">Share Result</button>
+        <button id="downloadButton" class="secondary-btn" data-i18n="download">Download Result</button>
+        <button id="retryButton" class="secondary-btn" data-i18n="retry">Try Another Test</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Personality World · <span data-i18n="footer">A fun journey of self-discovery.</span></p>
+    <small data-i18n="disclaimer">For entertainment and self-reflection only. Not a psychological diagnosis.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
